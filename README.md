@@ -6,6 +6,7 @@
 
 - Макет у Figma: https://www.figma.com/design/Ef631aWQ8Ytwwv3tOIhITO
 - Версія макета: `Wireframes_v2.4`
+- Відео захисту: https://youtu.be/QXm1Yhsl8i0
 
 ## Документи
 
